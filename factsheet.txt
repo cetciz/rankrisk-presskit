@@ -1,9 +1,9 @@
 RANK RISK: GUESS THE ORDER - FACT SHEET
 
-Developer:   Çetin Çağlar (CetCiz Games), solo developer from Turkey
-Release:     December 1, 2026, 18:45 UTC (10:45 PT / 13:45 ET)
+Developer:   Çetin Çağlar (CetCiz Games), Turkey
+Release:     Out now (released December 1, 2026)
 Platforms:   Windows 10/11 (64-bit), macOS (native on Apple Silicon and Intel)
-Price:       $2.99 USD, 20% launch discount for the first week
+Price:       $2.99 USD
 Genre:       Trivia, puzzle, casual
 Players:     Single-player
 Language:    English
@@ -14,14 +14,14 @@ Steam:       https://store.steampowered.com/app/4818950/Rank_Risk_Guess_the_Orde
 Press:       info@cetincaglar.com.tr
 
 SHORT DESCRIPTION
-Rank six answer cards in the correct order, choose how much RP to risk, and use limited
-attempts to solve each puzzle. Build streaks, chase bigger payouts, and climb the
-leaderboards in this fast-paced trivia ranking game.
+Put six cards in the right order: inventions by year, planets by size, peppers by heat.
+Bet your points before you answer, use the clues to fix your mistakes, and climb from
+Rookie to Legend. 120 questions, no timer.
 
 ABOUT
-Every round deals you six answer cards and one goal: put them in the right order. Slowest
-to fastest animal. Mildest to hottest pepper. Oldest to newest invention. Smallest to
-largest planet. Before each question you decide how many Rank Points (RP) to risk, up to
+Every round deals you six answer cards and one goal: put them in the right order. Oldest
+to newest invention. Smallest to largest planet. Mildest to hottest pepper. Slowest to
+fastest animal. Before each question you decide how many Rank Points (RP) to risk, up to
 an all-in Max Risk. When your order is wrong, the game only tells you how many cards are
 in the right position, not which ones. Rethink and try again before your four attempts run
 out. Win to grow your RP, build streaks for bonus payouts, and climb from Rookie to Legend.
